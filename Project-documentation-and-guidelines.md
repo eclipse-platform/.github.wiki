@@ -1,0 +1,1 @@
+See https://github.com/eclipse-platform/.github/wiki/PMC-project-guidelines
