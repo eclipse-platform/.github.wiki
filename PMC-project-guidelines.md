@@ -1,3 +1,5 @@
+This page is used to document project standards and guidelines.
+
 # Issues
 
 With the move to Github the usage of issues and pull requests became
