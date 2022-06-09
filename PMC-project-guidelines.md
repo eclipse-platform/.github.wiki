@@ -34,7 +34,12 @@ issue, it should be part of the commit message.
 To be filled with guidelines regarding the UI updates removal of unmaintained functionality and other topics.
 
 
-# References
+# UI Guidelines:
+
+Tbt. currently in discussion of the PMC
+
+
+## Operating System UI Guidelines
 
 Gnome UI guidence https://developer.gnome.org/hig/patterns/feedback/dialogs.html
 
