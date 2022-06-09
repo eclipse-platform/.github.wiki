@@ -37,5 +37,7 @@ To be filled with guidelines regarding the UI updates removal of unmaintained fu
 # References
 
 Gnome UI guidence https://developer.gnome.org/hig/patterns/feedback/dialogs.html
+
 Mac UI guidence https://developer.apple.com/design/human-interface-guidelines/components/presentation/alerts/
 
+Windows UI guidence https://docs.microsoft.com/en-us/windows/apps/design/controls/dialogs-and-flyouts/dialogs
