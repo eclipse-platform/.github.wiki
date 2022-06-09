@@ -34,3 +34,8 @@ issue, it should be part of the commit message.
 To be filled with guidelines regarding the UI updates removal of unmaintained functionality and other topics.
 
 
+# References
+
+Gnome UI guidence https://developer.gnome.org/hig/patterns/feedback/dialogs.html
+Mac UI guidence https://developer.apple.com/design/human-interface-guidelines/components/presentation/alerts/
+
