@@ -33,6 +33,14 @@ issue, it should be part of the commit message.
 
 To be filled with guidelines regarding the UI updates removal of unmaintained functionality and other topics.
 
+# Committer disagreement resolution
+
+In the case committers disagree on given topic they are supposed to follow the management chain order for resolution. Commit reverts (unless resolving breakage!) and non-technical heated disputes **SHOULD NOT** happen. The following list explains actions to be taken by contributors to resolve issue:
+* Ask Project Lead(s) for resolution on the topic.
+* Project Lead(s) should clearly state their resolution is **as Project Lead** to eliminate chances that people are not aware of hierarchy.
+* In case of disagreement with a Project Lead issue **MUST BE* brought to Eclipse PMC for decision.
+* Eclipse PMC decision is **FINAL** .
+
 
 # UI Guidelines:
 
