@@ -40,7 +40,7 @@ In the case committers disagree on given topic they are supposed to follow the m
 * Project Lead(s) should clearly state their resolution is **as Project Lead** to eliminate chances that people are not aware of hierarchy.
 * In case of disagreement with a Project Lead issue **MUST BE** brought to Eclipse PMC for decision.
 * Eclipse PMC decision is **FINAL** unless there is project wide vote on the issue .
-* Alternatively, at any point committer may decide to ask for majority vote on an issue. It **MUST BE** held at the project development list and clearly marked as such e.g. by prefixing mail subject with [VOTE].
+* At any point committer may decide to ask for majority vote on an issue. It **MUST BE** held at the project development list and clearly marked as such e.g. by prefixing mail subject with [VOTE].
 
 # UI Guidelines:
 
