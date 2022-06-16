@@ -35,12 +35,15 @@ To be filled with guidelines regarding the UI updates removal of unmaintained fu
 
 # Committer disagreement resolution
 
-In the case committers disagree on given topic they are supposed to follow the management chain order for resolution. Commit reverts (unless resolving breakage!) and non-technical heated disputes **SHOULD NOT** happen. The following list explains actions to be taken by contributors to resolve issue:
-* Ask Project Lead(s) for resolution on the topic.
+In the case committers disagree on a code change or another change they should:
+
+* Ask a Project Lead(s) for resolution on the topic.
 * Project Lead(s) should clearly state their resolution is **as Project Lead** to eliminate chances that people are not aware of hierarchy.
-* In case of disagreement with a Project Lead issue **MUST BE** brought to Eclipse PMC for decision.
+* In case of disagreement with a Project Lead issue the issue can be brought to the Eclipse PMC for decision by the disagreeing party.
 * Eclipse PMC decision is **FINAL** unless there is project wide vote on the issue .
-* At any point committer may decide to ask for majority vote on an issue. It **MUST BE** held at the project development list and clearly marked as such e.g. by prefixing mail subject with [VOTE].
+* At any point committer may decide to ask for majority vote on an issue. It **MUST BE** held at the project development list and clearly marked as such e.g. by prefixing mail subject with [VOTE]. This will only be valid if a majority supports one of the proposed solutions.
+
+Committing changes in case of pending concerns from committers without the above process should not happen. Also you should not revert changes without following the above guidelines. 
 
 # UI Guidelines:
 
