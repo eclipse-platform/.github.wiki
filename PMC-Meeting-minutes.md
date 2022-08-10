@@ -26,5 +26,5 @@
   * If there is unclear case/need for more explanation we need exact questions to act on
 
 * Tycho OSGi Connect usage
-** FYI very promising effort to simplify our main build tool (https://github.com/eclipse/tycho/pull/1152)
-** Connect is very specific API for very tight problem zone so hopefully it works for the Tycho use case (Tom)
+  * FYI very promising effort to simplify our main build tool (https://github.com/eclipse/tycho/pull/1152)  
+  * Connect is very specific API for very tight problem zone so hopefully it works for the Tycho use case (Tom)
