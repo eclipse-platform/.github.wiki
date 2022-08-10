@@ -1,6 +1,6 @@
 # Meeting Minutes 
 
-August 10, 2022 - MQ, Jay, Alex, Tom, Lars
+## August 10, 2022 - MQ, Jay, Alex, Tom, Lars
 
 * Performance issue with Equinox startup in currently in analysis https://github.com/eclipse-equinox/equinox/issues/93
 * I-Build is now using Java 17, platform is still requiring Java 11
@@ -8,7 +8,7 @@ August 10, 2022 - MQ, Jay, Alex, Tom, Lars
   * Should be based on features in the Java language
   * M2e already requires Java 17 and Tycho plans to move to Java 17
 
-2022-07-20 - Alex, My, Jay, Tom
+## 2022-07-20 - Alex, My, Jay, Tom
 
 * Publish meeting minutes
   * Publish today's minutes to PMC mailing list for openness.
