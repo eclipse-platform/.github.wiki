@@ -1,4 +1,4 @@
-= Meeting Minutes 
+# Meeting Minutes 
 
 August 10, 2022 - MQ, JAy, Alex, Tom, Lars
 
