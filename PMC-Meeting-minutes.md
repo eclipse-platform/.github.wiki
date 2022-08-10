@@ -1,6 +1,6 @@
 # Meeting Minutes 
 
-August 10, 2022 - MQ, JAy, Alex, Tom, Lars
+August 10, 2022 - MQ, Jay, Alex, Tom, Lars
 
 * Performance issue with Equinox startup in currently in analysis https://github.com/eclipse-equinox/equinox/issues/93
 * I-Build is now using Java 17, platform is still requiring Java 11
