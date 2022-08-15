@@ -39,9 +39,10 @@ In the case committers disagree on a code change or another change they should:
 
 * Ask a Project Lead(s) for resolution on the topic.
 * Project Lead(s) should clearly state their resolution is **as Project Lead** to eliminate chances that people are not aware of hierarchy.
-* In case of disagreement with a Project Lead issue the issue can be brought to the Eclipse PMC for decision by the disagreeing party.
-* Eclipse PMC decision is **FINAL** unless there is project wide vote on the issue .
-* At any point committer may decide to ask for majority vote on an issue. It **MUST BE** held at the project development list and clearly marked as such e.g. by prefixing mail subject with [VOTE]. This will only be valid if a majority supports one of the proposed solutions.
+* In case of disagreement with a Project Lead issue, the issue can be brought to the Eclipse PMC for decision by the disagreeing party.
+* The Eclipse PMC decision may be overridden via a project-wide vote on the issue.
+* A disagreement with the PMC may be escalated to the EMO and beyond as described in the Eclipse Foundation Project Handbook's [grievances section](https://www.eclipse.org/projects/handbook/#6_5_Grievance_Handling).
+* At any point a committer may decide to ask for majority vote on an issue. It **MUST BE** held on the project development list and must be clearly marked as such e.g. by prefixing mail subject with [VOTE]. This will only be valid if a majority supports one of the proposed solutions.
 
 Committing changes in case of pending concerns from committers without the above process should not happen. Also you should not revert changes without following the above guidelines. 
 
