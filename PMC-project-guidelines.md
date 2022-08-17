@@ -48,7 +48,7 @@ Committing changes in case of pending concerns from committers without the above
 
 # UI Guidelines:
 
-Tbt. currently in discussion of the PMC
+Eclipse UI (current colors, layout) is not API and Eclipse should follow OS guidelines.
 
 
 ## Operating System UI Guidelines
