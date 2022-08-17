@@ -1,5 +1,30 @@
 # Meeting Minutes 
 
+## August 17, 2022 - Alex, Tom, Lars
+
+* API removal simplification
+  * Use only the @Deprecated(forRemoval=true, since="release_in_which_the_API_was_marked_for_deletion")) annotation and Javadoc  for new API removals for bundles using Java 11 to mark API for removal
+  * Keep the removal document for cases in which the bundle is below Java 11 or for other special which do not fit into the Java code
+  * We still the 2 years of removal time
+  * Agreed by all present PMC members
+
+Example:
+``` 
+ * @deprecated Use
+ *             {@link org.eclipse.core.databinding.conversion.text.NumberToStringConverter}
+ *             instead, which does not use {@code com.ibm.icu} as that package
+ *             is planned to be removed.
+ */
+@Deprecated(forRemoval = true, since = "4.16")`
+public class NumberToStringConverter extends AbstractNumberToStringConverter {
+....
+``` 
+* Merge of repositories
+  * Overall positive effect for future work in Equinox
+  * Simplifies releng work significantly
+  * Merge of repositories will continue after the September release 
+* September release looks good, no big regression
+
 ## August 10, 2022 - MQ, Jay, Alex, Tom, Lars
 
 * Performance issue with Equinox startup in currently in analysis https://github.com/eclipse-equinox/equinox/issues/93
