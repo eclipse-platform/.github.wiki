@@ -46,6 +46,31 @@ In the case committers disagree on a code change or another change they should:
 
 Committing changes in case of pending concerns from committers without the above process should not happen. Also you should not revert changes without following the above guidelines. 
 
+# API removal process
+
+See [Eclipse Project Deprecation Policy](https://wiki.eclipse.org/Eclipse/API_Central/Deprecation_Policy) for more information.
+
+* Use the @Deprecated(forRemoval=true, since="release_in_which_the_API_was_marked_for_deletion")) annotation and Javadoc for new API removals for bundles using Java 11 to mark API for removal, an extra entry in the removal document from [removal document](https://github.com/eclipse-platform/eclipse.platform.common/blob/master/bundles/org.eclipse.platform.doc.isv/porting/removals.html) is not necessary anymore
+* Keep the [removal document](https://github.com/eclipse-platform/eclipse.platform.common/blob/master/bundles/org.eclipse.platform.doc.isv/porting/removals.html) for cases in which the bundle is below Java 11 or for other special which do not fit into the Java code. For such cases a new entry is necessary for planned API removals
+* If appropriate the @noextend @noreference and @noinstantiate Javadoc annotation should be added to the class
+* After 2 years of announced deletion, the API can be removed
+* Javadoc generates detailed [list of forRemoval](http://help.eclipse.org/latest/topic/org.eclipse.platform.doc.isv/reference/api/deprecated-list.html#forRemoval) API which can be seen at 
+* PMC approval for planned API removal is required, either via the pull request or via the mailing list
+
+Example of a deprecation comment:
+
+``` 
+* XXX
+ * @noreference
+ * @noextend
+ * @noimplement
+ * @deprecated This XXX (class/method/field) will be removed in a future release. Use XXX instead.
+ */
+@Deprecated(forRemoval = true, since = "4.16")
+``` 
+* The PMC may decide to back out of an API removal
+* In general, removing a deprecated API does NOT cause the increase of the major version segment.
+
 # UI Guidelines:
 
 Eclipse UI (current colors, layout) is not API and Eclipse should follow OS guidelines.
