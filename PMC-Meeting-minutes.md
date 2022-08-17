@@ -7,6 +7,7 @@
   * Keep the removal document for cases in which the bundle is below Java 11 or for other special which do not fit into the Java code
   * If appropriate the @noextend @noreference and @noinstantiate Javadoc annotation should be added to the class
   * We still the 2 years of removal time
+  * Javadoc generates far more detailed list of forRemoval API which can be seen at http://help.eclipse.org/latest/topic/org.eclipse.platform.doc.isv/reference/api/deprecated-list.html#forRemoval
   * Agreed by all present PMC members
 
 Example:
