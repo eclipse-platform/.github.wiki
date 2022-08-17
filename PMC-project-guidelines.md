@@ -54,7 +54,7 @@ See [Eclipse Project Deprecation Policy](https://wiki.eclipse.org/Eclipse/API_Ce
 * Keep the [removal document](https://github.com/eclipse-platform/eclipse.platform.common/blob/master/bundles/org.eclipse.platform.doc.isv/porting/removals.html) for cases in which the bundle is below Java 11 or for other special which do not fit into the Java code. For such cases a new entry is necessary for planned API removals
 * If appropriate the @noextend @noreference and @noinstantiate Javadoc annotation should be added to the class
 * After 2 years of announced deletion, the API can be removed
-* Javadoc generates detailed [list of forRemoval](http://help.eclipse.org/latest/topic/org.eclipse.platform.doc.isv/reference/api/deprecated-list.html#forRemoval) API which can be seen at 
+* Javadoc generates detailed [list of forRemoval](http://help.eclipse.org/latest/topic/org.eclipse.platform.doc.isv/reference/api/deprecated-list.html#forRemoval) API 
 * PMC approval for planned API removal is required, either via the pull request or via the mailing list
 
 Example of a deprecation comment:
