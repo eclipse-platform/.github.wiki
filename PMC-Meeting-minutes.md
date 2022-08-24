@@ -2,6 +2,12 @@
 
 ## August 17, 2022 - Alex, Tom, Lars
 
+* 4.25 release status
+  * RC1 on track, no blockers
+  * Maven story improved in this cycle but a lot more to be done in future releases so there are no more "break the Maven world" issues like previous release
+
+## August 17, 2022 - Alex, Tom, Lars
+
 * API removal simplification
   * Use the @Deprecated(forRemoval=true, since="release_in_which_the_API_was_marked_for_deletion")) annotation and Javadoc  for new API removals for bundles using Java 11 to mark API for removal, an extra entry in the removal document from https://github.com/eclipse-platform/eclipse.platform.common/blob/master/bundles/org.eclipse.platform.doc.isv/porting/removals.html is not necessary anymore
   * Keep the removal document for cases in which the bundle is below Java 11 or for other special which do not fit into the Java code
