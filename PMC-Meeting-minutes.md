@@ -1,5 +1,12 @@
 # Meeting Minutes 
 
+## September 21, 2022 - Alex, Tom, Lars
+* 4.26 development ongoing
+  * Java 19 support in the process of being merged to main dev branch
+* New OSGi Core specification is in the works.  No timeline yet on when new APIs will be available to start implementing
+  * Discussed needs to publish a milestone of the Core Framework implementation (org.eclipse.osgi) to a maven repository.
+  * Perhaps it doesn't need to be maven central, but likely cannot be a snapshot repository.
+
 ## August 17, 2022 - Alex, Tom, Lars
 
 * 4.25 release status
