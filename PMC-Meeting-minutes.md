@@ -1,5 +1,5 @@
 # Meeting Minutes 
-## September 28, 2022 - Alex, Tom, Lars, Jay
+## September 28, 2022 - Alex, Tom, Lars, Jay, MQ
 * New JDT lead Andrey Loskutov
 
 ## September 21, 2022 - Alex, Tom, Lars
