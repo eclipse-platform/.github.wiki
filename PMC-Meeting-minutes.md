@@ -1,4 +1,6 @@
 # Meeting Minutes 
+## September 28, 2022 - Alex, Tom, Lars, Jay
+* New JDT lead Andrey Loskutov
 
 ## September 21, 2022 - Alex, Tom, Lars
 * 4.26 development ongoing
