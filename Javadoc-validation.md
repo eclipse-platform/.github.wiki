@@ -22,3 +22,7 @@ The projects are under https://github.com/eclipse-platform/eclipse.platform.comm
 Example https://github.com/eclipse-platform/eclipse.platform.common/pull/19/files
 
 See also https://wiki.eclipse.org/How_to_add_things_to_the_Eclipse_doc
+
+Source code for javadoc bundles is located at https://github.com/eclipse-platform/eclipse.platform.common.
+javadoc is generated using ant script `buildDoc.xml` located in each of the java doc plugin source. we use eclipse antrunner to run this script.
+The specific location where we actually generate is https://github.com/eclipse-platform/eclipse.platform.common/blob/54455a117960237d69a9d840e61872641cafdaaa/bundles/org.eclipse.jdt.doc.isv/buildDoc.xml#L141. The javadoc executable will generate a doc.bin.log file with all the errors javadoc executable found. This gets renamed appropriately with this line https://github.com/eclipse-platform/eclipse.platform.releng.aggregator/blob/1bbda0a96dc04e93bdc1bb91813a5d98b5659653/cje-production/mbscripts/mb300_gatherEclipseParts.sh#L247
