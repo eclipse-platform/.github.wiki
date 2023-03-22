@@ -8,6 +8,8 @@ Javadoc errors are logged under "[Javadoc Logs](https://download.eclipse.org/ecl
 
 If the javadoc error files are not empty, [org.eclipse.releng.tests.BuildTests.testJavadocLogs](https://github.com/eclipse-platform/eclipse.platform.releng/blob/38cbc6b6faa2bc247781505be810333e6496bd32/bundles/org.eclipse.releng.tests/src/org/eclipse/releng/tests/BuildTests.java#L299) will report a fail.
 
+The logs about javadoc execution itself are under "[Release engineering build logs](https://download.eclipse.org/eclipse/downloads/drops4/R-4.27-202303020300/buildlogs.php)" and there under "[mb220_buildSdkPatch.sh.log](https://download.eclipse.org/eclipse/downloads/drops4/R-4.27-202303020300/buildlogs/mb220_buildSdkPatch.sh.log)".
+
 ## TODO
 
 How the build is triggered and where to find tasks output which produce error files like `jdt.doc.isv.javadoc.txt`
