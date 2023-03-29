@@ -1,6 +1,8 @@
 # How the javadoc validation test works
 
-## This is an attempt to document the process I'm not familiar with : so please fix if anything here is wrong or incomplete!
+## This is an attempt to document the process I'm not familiar with 
+
+**please fix if anything here is wrong or incomplete!**
 
 ## Test artifacts
 
@@ -9,6 +11,14 @@ Javadoc errors are logged under "[Javadoc Logs](https://download.eclipse.org/ecl
 If the javadoc error files are not empty, [org.eclipse.releng.tests.BuildTests.testJavadocLogs](https://github.com/eclipse-platform/eclipse.platform.releng/blob/38cbc6b6faa2bc247781505be810333e6496bd32/bundles/org.eclipse.releng.tests/src/org/eclipse/releng/tests/BuildTests.java#L299) will report a fail.
 
 The logs about javadoc execution itself are under "[Release engineering build logs](https://download.eclipse.org/eclipse/downloads/drops4/R-4.27-202303020300/buildlogs.php)" and there under "[mb220_buildSdkPatch.sh.log](https://download.eclipse.org/eclipse/downloads/drops4/R-4.27-202303020300/buildlogs/mb220_buildSdkPatch.sh.log)".
+
+
+## Touch_doc_bundles
+
+There is some undocumented jenkins Job / build step that seem to be required to properly regenerate javadoc:
+https://ci.eclipse.org/releng/job/Touch_doc_bundles/
+
+This "touches" tree files in doc bundles, see https://github.com/eclipse-platform/eclipse.platform.common/commit/d9a126d592dd84a1805b2d0e8ef80bfcaeba6cff
 
 ## TODO
 
