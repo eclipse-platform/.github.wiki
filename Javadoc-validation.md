@@ -14,11 +14,29 @@ The logs about javadoc execution itself are under "[Release engineering build lo
 
 
 ## Touch_doc_bundles
+This is a workaround for stopping comparator to throwaway newly built bundles.
 
-There is some undocumented jenkins Job / build step that seem to be required to properly regenerate javadoc:
-https://ci.eclipse.org/releng/job/Touch_doc_bundles/
+### Build Process
+There are two items in the build process we need to be aware of
 
-This "touches" tree files in doc bundles, see https://github.com/eclipse-platform/eclipse.platform.common/commit/d9a126d592dd84a1805b2d0e8ef80bfcaeba6cff
+#### Calculation of qualifier
+The qualifier is calculated as timestampof latest file change among the source files for that bundle. Basically the last commit timestamp for that bundle.
+Please note: The timestamp is in UTC for plugins and New York time for features
+
+#### Workings of comparator
+Towards the end of building a bundle comparator kicks in. here are the steps it follows
+1. Identify if there are any bundles with the same version and qualifier combination in comparator baseline. Comparator baseline is defined by comparator.repo property in the parent pom. example [<comparator.repo>https://download.eclipse.org/eclipse/updates/4.28-I-builds</comparator.repo>](https://github.com/eclipse-platform/eclipse.platform.releng.aggregator/blob/b8aabcb3b9e1f1f76351f363b934db62d3ee3966/eclipse-platform-parent/pom.xml#L82)
+2. If not found retain currently built bundle
+3. If found
+   1. Compare the contents in baseline bundle and current built bundle. Report any differences. These differences are reposted as comparator errors
+   2. Replace currently built bundle with the one from comparator baseline. This happens irrespective of whether we have differences in old and newly built bundles
+
+#### Building of doc bundles
+In three doc bundles we include generated javadoc from the bundle sources. While calculating the qualifier we don't consider the java doc sources. This causes qualifier to remain same across multiple builds. 
+Since the qualifier remains same at the end of the build the comparator replaces new javadoc with old javadoc.
+To avoid replacement by comparator we need to bump up version or qualifier.  
+
+The job https://ci.eclipse.org/releng/job/Touch_doc_bundles/ bumps up qualifier so the comparator will not find a baseline version. This we will retain newer bundle.
 
 ## TODO
 
