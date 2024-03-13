@@ -44,7 +44,9 @@ In the case committers disagree on a code change or another change they should:
 * A disagreement with the PMC may be escalated to the EMO and beyond as described in the Eclipse Foundation Project Handbook's [grievances section](https://www.eclipse.org/projects/handbook/#6_5_Grievance_Handling).
 * At any point a committer may decide to ask for majority vote on an issue. It **MUST BE** held on the project development list and must be clearly marked as such e.g. by prefixing mail subject with [VOTE]. This will only be valid if a majority supports one of the proposed solutions.
 
-Committing changes in case of pending concerns from committers without the above process should not happen. Also you should not revert changes without following the above guidelines. 
+Committing changes in case of pending concerns from committers without the above process should not happen. If they are committed by accident or because of a misunderstanding, these changes should be reverted and a new change with the original changes re-created so that the discussion can continue. 
+
+If changes are merged and someone finds later an issue with these, they should not be reverted without following the above guidelines, i.e. the person who did the change should have to opportunity to comment.
 
 # API removal process
 
