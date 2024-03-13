@@ -33,6 +33,10 @@ issue, it should be part of the commit message.
 
 To be filled with guidelines regarding the UI updates removal of unmaintained functionality and other topics.
 
+# Code of conduct
+
+[Community Code of Conduct](https://github.com/eclipse-platform/.github?tab=coc-ov-file#readme)
+
 # Committer disagreement resolution
 
 In the case committers disagree on a code change or another change they should:
